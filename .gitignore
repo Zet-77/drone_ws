@@ -1,0 +1,14 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+*.code-workspace
+.DS_Store
+*~
+datasets/
+*.pt
+*.onnx
